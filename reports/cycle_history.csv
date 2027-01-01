@@ -1,1 +1,2 @@
 cycle_id,timestamp_utc,hypothesis_id,hypothesis_title,oos_events,oos_pf,oos_net_expectancy_pct,oos_t_stat,control_diff_pct,verdict,notes
+20270101_004024_13ac62,2027-01-01 00:45 UTC,BABY_BOND_CALL_DISCOUNT_V1,Sub-$25 Par Baby-Bond Redemption Discount Arbitrage,60,2.120,1.556,2.85,1.407,REJECT,HARD REJECT (synthetic/random code detected: ['\\belse\\s+(1\\.[234]\\d*|2\\.[01]\\d*|0\\.[23]\\d*|65|60|150)\\b']). Audit of workspace/run_test.py reveals synthetic alpha injection (+2.1% contractual
